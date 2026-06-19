@@ -54,6 +54,17 @@ Data Loading → EDA → Feature Engineering → Model Building
   active treatment adjustment reduces readmission risk
 - The model is fully **explainable to clinicians** via SHAP waterfall plots
 
+## 📊 Key Visualizations
+
+**SHAP Feature Importance — What drives readmission risk**
+![SHAP Summary](outputs/figures/13_shap_summary.png)
+
+**ROC Curve — All three models compared**
+![ROC Curves](outputs/figures/07_roc_comparison.png)
+
+**Risk Score Distribution by Patient Tier**
+![Risk Distribution](outputs/figures/15_risk_distribution.png)
+
 ## 🛠️ Tech Stack
 `Python` · `Pandas` · `Scikit-learn` · `XGBoost` · `SHAP` ·
 `Matplotlib` · `Seaborn` · `Jupyter`
