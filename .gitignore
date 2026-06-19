@@ -1,0 +1,25 @@
+# Virtual environment
+venv/
+env/
+
+# Data files (too large for GitHub, also UCI license)
+data/diabetic_data.csv
+
+# Trained model files (large binaries)
+outputs/models/*.pkl
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
